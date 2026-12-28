@@ -1,0 +1,8 @@
+/* .item {
+    background: khaki;
+    color: black;
+    font-weight: 500;
+} */
+
+/* instead of writing the styling in App.css we should use css module. 
+To avoid classname collisions. */

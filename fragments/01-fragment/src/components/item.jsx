@@ -1,9 +1,7 @@
+import styles from "./item.module.css";
+
 const Item = ({ fooditem }) => {
-  return (
-    <li key={fooditem} className="list-group-item">
-      {fooditem}
-    </li>
-  );
+  return <li className={`list-group-item ${styles.item}`}>{fooditem}</li>;
 };
 
 export default Item;
