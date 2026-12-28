@@ -1,11 +1,12 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
+import Fooditem from "./components/fooditem";
+import Error from "./components/error";
 
 function App() {
-  // let foodItems = ["Dal", "Salad", "Milk", "Roti", "Green vegetables"];
-  let foodItems = [];
-
+  let foodItems = ["Dal", "Salad", "Milk", "Roti", "Green vegetables"];
+  // let foodItems = [];
 
   // conditional rendering
 
@@ -18,18 +19,11 @@ function App() {
       {/* <div> */}
       <h1>Healthy Foods</h1>
       {/* using ternery operator  */}
-      {foodItems.length === 0 ? <h3>There is no food.</h3> : null}
-
+      <Error food={foodItems}></Error>
       {/* another method using logical operator */}
       {/* {foodItems.length === 0 && <h3>There is no food.</h3>} */}
 
-
-      <ul className="list-group">
-        {foodItems.map(item => <li key = {item} className="list-group-item">{item}</li>)}
-
-        {/* map ka use karke hum dynamic list bhi bana sakte hai. Jaise upar banaya gya hai */}
-        
-      </ul>
+      <Fooditem food={foodItems}></Fooditem>
       {/* </div> */}
     </React.Fragment>
 
