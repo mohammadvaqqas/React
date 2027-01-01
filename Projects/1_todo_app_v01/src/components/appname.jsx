@@ -1,5 +1,7 @@
+import styles from "./appname.module.css";
+
 function Appname() {
-    return <h1>TO-DO App</h1>
+  return <h1>TO-DO App</h1>;
 }
 
 export default Appname;

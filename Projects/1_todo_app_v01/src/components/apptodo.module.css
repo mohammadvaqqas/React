@@ -1,0 +1,17 @@
+.w-row {
+    margin: 5px;
+}
+
+.w-btn {
+    width: 80px;
+}
+
+.row {
+    text-align: left;
+    padding-left: 40px;
+    padding-bottom: 10px;
+}
+
+input {
+    width: 100%;
+}

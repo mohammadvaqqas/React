@@ -1,19 +1,28 @@
 import Appname from "./components/appname";
 import Apptodo from "./components/apptodo";
-import Todoitem1 from "./components/todoitem1";
-import Todoitem2 from "./components/todoitem2";
+import TodoItems from "./components/todoitems";
 import "./App.css";
 
 function App() {
+  const todoItems = [
+    {
+      name: "Buy Milk",
+      dueDate: "26/12/2026",
+    },
+    {
+      name: "Go To College",
+      dueDate: "26/12/2026",
+    },
+    {
+      name: "Drink water",
+      dueDate: "today",
+    },
+  ];
   return (
     <center id="todo-container">
       <Appname />
       <Apptodo />
-      <div className="items-container">
-        <Todoitem1 />
-        <Todoitem2 />
-      </div>
-      
+      <TodoItems todoItems={todoItems}></TodoItems>
     </center>
   );
 }
